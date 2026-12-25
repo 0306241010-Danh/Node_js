@@ -1,0 +1,5 @@
+console.log(Number('42'), Number(''), Number('4a'))
+console.log(parseInt('42px'), parseFloat('3.5kg'))
+console.log('5' + 3, '5' - 3, '5' * '2')
+console.log(1 == '1', 1 === '1', null == undefined, null === undefined)
+console.log(0 || 'x', 0 ?? 'x', '' || 'y', '' ?? 'y')
