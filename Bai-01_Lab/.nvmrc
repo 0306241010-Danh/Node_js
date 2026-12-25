@@ -1,0 +1,4 @@
+mkdir lab01
+cd lab01
+echo 20 > .nvmrc
+code .
