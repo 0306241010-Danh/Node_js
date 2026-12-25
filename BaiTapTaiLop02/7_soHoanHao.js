@@ -1,8 +1,3 @@
-/**
- * Kiem tra so hoan hao
- * @param {number} n - So can kiem tra
- * @returns {boolean} True neu la so hoan hao
- */
 function laSoHoanHao(n) {
     let tong = 0;
 
@@ -15,9 +10,6 @@ function laSoHoanHao(n) {
     return tong === n;
 }
 
-/**
- * In cac so hoan hao nho hon 10000
- */
 function inSoHoanHao() {
     console.log("Cac so hoan hao:");
 
@@ -28,11 +20,6 @@ function inSoHoanHao() {
     }
 }
 
-/**
- * Kiem tra so Armstrong co 3 chu so
- * @param {number} n - So can kiem tra
- * @returns {boolean} True neu la so Armstrong
- */
 function laSoArmstrong(n) {
     let tram = Math.floor(n / 100);
     let chuc = Math.floor(n / 10) % 10;
@@ -43,9 +30,7 @@ function laSoArmstrong(n) {
     return tong === n;
 }
 
-/**
- * In cac so Armstrong co 3 chu so
- */
+
 function inSoArmstrong() {
     console.log("Cac so Armstrong:");
 
